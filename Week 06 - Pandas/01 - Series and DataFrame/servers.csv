@@ -1,0 +1,4 @@
+hostname,used,total,status
+web-01,45,100,ok
+web-02,80,100,warn
+db-01,60,100,ok
