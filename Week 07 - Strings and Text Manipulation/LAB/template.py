@@ -3,7 +3,7 @@ RECORD CHECK  -  my version
 ===========================
 
 Name : MARIAM AAMIR 
-Lane : IT      (delete two)
+Lane : IT      
 Date : 13 November 2026
 
 Run it:  python template.py
