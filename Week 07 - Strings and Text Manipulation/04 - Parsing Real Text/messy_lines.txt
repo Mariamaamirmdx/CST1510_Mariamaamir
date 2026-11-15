@@ -1,0 +1,3 @@
+hostname=server1, used=45, total=100
+hostname = server2, used = 80, total = 100
+hostname=server3, used=95, total=100
